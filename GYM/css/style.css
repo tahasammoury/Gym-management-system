@@ -1,0 +1,55 @@
+/* css/style.css */
+:root {
+    --primary-color: #00f3ff;
+    --bg-dark: #0a0a0a;
+    --text-white: #ffffff;
+    --font-main: 'Poppins', sans-serif;
+}
+
+body {
+    font-family: var(--font-main);
+    background-color: #f8f9fa;
+    color: #333;
+}
+
+.bg-dark {
+    background-color: var(--bg-dark) !important;
+}
+
+.navbar-brand {
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: var(--primary-color) !important;
+}
+
+.nav-link:hover {
+    color: var(--primary-color) !important;
+}
+
+.btn-primary {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+    color: #000;
+}
+
+.btn-primary:hover {
+    background-color: #00d0dd;
+    border-color: #00d0dd;
+    color: #000;
+}
+
+.card {
+    border-radius: 10px;
+    transition: transform 0.3s;
+    border: none;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* Reusing some Bookstore layout classes if needed */
+.row.mt-5 {
+    margin-top: 3rem !important;
+}
